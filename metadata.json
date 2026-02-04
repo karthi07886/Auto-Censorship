@@ -1,0 +1,5 @@
+{
+  "name": "SafeView AI",
+  "description": "An advanced web interface for detecting and censoring sensitive content in images and videos using AI. Features real-time region-based blurring and pixelation customization.",
+  "requestFramePermissions": []
+}
